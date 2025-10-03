@@ -1,0 +1,46 @@
+Race results (5.00 km, TYPE: MIXED):
+#   Name                                    Time(s)     Rank    Speed       Accel       Handling    Nitro   
+---------------------------------------------------------------------------------------------------------
+1   Ferrari FXX K                           30.56       1000    351.80      77.65       39.22       66.02   
+2   Ferrari F12tdf                          30.70       995     349.30      75.84       34.59       73.63   
+3   Lego Ferrari FXXK                       31.11       982     351.80      77.14       39.23       52.41   
+4   Glickenhaus 003S                        31.34       975     353.50      74.18       33.49       52.98   
+5   Apollo IE                               31.63       966     337.00      76.81       50.83       53.75   
+6   Aston Martin Vulkan                     32.79       932     330.30      73.78       40.47       51.81   
+7   Lamborghini Asterion                    32.86       930     324.10      75.11       39.80       59.95   
+8   Lamborghini Gallardo LP 560-4           33.26       919     327.20      68.34       53.52       40.16   
+9   Lotus Evora Sport 410                   33.70       907     317.70      71.27       50.30       46.56   
+10  DS Automobiles DS E-Tense               34.66       881     270.10      76.07       81.27       72.30   
+11  Dodge Challenger 392 Hemi Scat Pack     36.79       830     288.30      65.62       38.15       54.86
+
+
+Race results (5.00 km, TYPE: STRAIGHT):
+#   Name                                    Time(s)     Rank    Speed       Accel       Handling    Nitro   
+---------------------------------------------------------------------------------------------------------
+1   Ferrari FXX K                           23.97       1000    351.80      77.65       39.22       66.02   
+2   Ferrari F12tdf                          24.04       997     349.30      75.84       34.59       73.63   
+3   Lego Ferrari FXXK                       24.30       986     351.80      77.14       39.23       52.41   
+4   Glickenhaus 003S                        24.33       985     353.50      74.18       33.49       52.98   
+5   Apollo IE                               25.04       957     337.00      76.81       50.83       53.75   
+6   Aston Martin Vulkan                     25.73       931     330.30      73.78       40.47       51.81   
+7   Lamborghini Asterion                    25.90       925     324.10      75.11       39.80       59.95   
+8   Lamborghini Gallardo LP 560-4           26.23       914     327.20      68.34       53.52       40.16   
+9   Lotus Evora Sport 410                   26.67       898     317.70      71.27       50.30       46.56   
+10  DS Automobiles DS E-Tense               28.93       828     270.10      76.07       81.27       72.30   
+11  Dodge Challenger 392 Hemi Scat Pack     29.06       825     288.30      65.62       38.15       54.86
+
+
+Race results (5.00 km, TYPE: TECHNICAL):
+#   Name                                    Time(s)     Rank    Speed       Accel       Handling    Nitro   
+---------------------------------------------------------------------------------------------------------
+1   Ferrari FXX K                           38.00       1000    351.80      77.65       39.22       66.02   
+2   Apollo IE                               38.33       991     337.00      76.81       50.83       53.75   
+3   Lego Ferrari FXXK                       38.44       988     351.80      77.14       39.23       52.41   
+4   Ferrari F12tdf                          38.60       984     349.30      75.84       34.59       73.63   
+5   Glickenhaus 003S                        39.17       970     353.50      74.18       33.49       52.98   
+6   DS Automobiles DS E-Tense               39.68       957     270.10      76.07       81.27       72.30   
+7   Lamborghini Gallardo LP 560-4           39.98       950     327.20      68.34       53.52       40.16   
+8   Aston Martin Vulkan                     40.30       942     330.30      73.78       40.47       51.81   
+9   Lamborghini Asterion                    40.49       938     324.10      75.11       39.80       59.95   
+10  Lotus Evora Sport 410                   40.63       935     317.70      71.27       50.30       46.56   
+11  Dodge Challenger 392 Hemi Scat Pack     45.21       840     288.30      65.62       38.15       54.86
